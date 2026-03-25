@@ -1,0 +1,72 @@
+---
+const links = [
+  { label: 'Pakalpojumi', href: '#pakalpojumi' },
+  { label: 'Par mani',    href: '#par-mani' },
+  { label: 'Cenas',       href: '#cenas' },
+];
+---
+<header id="nav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+  <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+    <!-- Logo -->
+    <a href="/" class="font-heading font-semibold text-white tracking-tight hover:text-brand-accent transition-colors duration-200">
+      Gustavs Dornis
+    </a>
+
+    <!-- Desktop nav -->
+    <nav class="hidden md:flex items-center gap-8">
+      {links.map(l => (
+        <a
+          href={l.href}
+          class="text-sm text-white/60 hover:text-white transition-colors duration-200 font-medium"
+        >
+          {l.label}
+        </a>
+      ))}
+    </nav>
+
+    <!-- CTA -->
+    <a
+      href="#zvans"
+      class="hidden md:inline-flex items-center gap-2 bg-brand-accent hover:bg-brand-accent-hover text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors duration-200"
+    >
+      Rezervēt zvanu
+    </a>
+
+    <!-- Mobile menu button -->
+    <button id="menu-btn" class="md:hidden text-white/70 hover:text-white" aria-label="Atvērt izvēlni">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="3" y1="6"  x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-brand-surface border-t border-white/10 px-6 py-4 flex flex-col gap-4">
+    {links.map(l => (
+      <a href={l.href} class="text-sm text-white/70 hover:text-white transition-colors">{l.label}</a>
+    ))}
+    <a href="#zvans" class="inline-flex justify-center bg-brand-accent text-white text-sm font-semibold px-5 py-2.5 rounded-full mt-2">
+      Rezervēt zvanu
+    </a>
+  </div>
+</header>
+
+<script>
+  // Scroll effect — add blur/bg when scrolled
+  const nav = document.getElementById('nav')!;
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 20) {
+      nav.classList.add('bg-brand-bg/90', 'backdrop-blur-md', 'border-b', 'border-white/5');
+    } else {
+      nav.classList.remove('bg-brand-bg/90', 'backdrop-blur-md', 'border-b', 'border-white/5');
+    }
+  });
+
+  // Mobile toggle
+  const btn = document.getElementById('menu-btn')!;
+  const menu = document.getElementById('mobile-menu')!;
+  btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+</script>

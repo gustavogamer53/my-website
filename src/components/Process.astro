@@ -1,0 +1,52 @@
+---
+const steps = [
+  {
+    n: '1',
+    title: 'Stratēģijas zvans',
+    desc: 'Mēs iepazīstamies, aprunājam tavu uzņēmumu, mērķus un to, ko tu vēlies sasniegt ar jauno mājas lapu. Bezmaksas, bez saistībām.',
+  },
+  {
+    n: '2',
+    title: 'Dizains un izstrāde',
+    desc: 'Es izveido pilnu dizainu un izstrādāju mājas lapu Framer. Tu saņem regulārus atjauninājumus un vari iesaistīties procesā.',
+  },
+  {
+    n: '3',
+    title: 'Mājas lapas piegāde',
+    desc: 'Pēc tavā apstiprināšanas mājas lapa tiek publicēta. Pirmais mēnesis atbalsts — bez maksas.',
+  },
+];
+---
+<section class="py-24 px-6">
+  <div class="max-w-6xl mx-auto">
+
+    <div class="reveal mb-6">
+      <span class="text-xs text-brand-accent font-semibold uppercase tracking-widest block mb-4">Process</span>
+      <h2 class="font-heading font-bold text-3xl sm:text-4xl">
+        Vienkāršs process<br />bez galvassāpēm
+      </h2>
+    </div>
+    <p class="reveal text-white/50 max-w-xl mb-14 leading-relaxed">
+      Trīs soļi no nulles līdz gatavai, profesionālai mājas lapai.
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-5">
+      {steps.map((s, i) => (
+        <div
+          class="reveal relative bg-brand-surface border border-white/8 rounded-2xl p-8 hover:border-brand-accent/25 transition-all duration-300"
+          style={`transition-delay: ${i * 80}ms`}
+        >
+          <div class="font-heading font-bold text-6xl text-white/6 absolute top-6 right-6 leading-none select-none">
+            {s.n}
+          </div>
+          <div class="w-10 h-10 rounded-full border-2 border-brand-accent flex items-center justify-center mb-6">
+            <span class="font-heading font-bold text-brand-accent text-sm">{s.n}</span>
+          </div>
+          <h3 class="font-heading font-semibold text-base text-white mb-3">{s.title}</h3>
+          <p class="text-sm text-white/50 leading-relaxed">{s.desc}</p>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>

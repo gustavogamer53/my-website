@@ -1,0 +1,89 @@
+---
+const website = [
+  '1–2 nedēļu izstrāde',
+  'Pielāgots dizains',
+  'Framer izstrāde',
+  'Mobilā versija iekļauta',
+  'Techniskais SEO',
+  'Bezmaksas 1. mēneša atbalsts',
+  'Nekāda priekšapmaksa',
+];
+
+const maintenance = [
+  'Ikmēneša labojumi un izmaiņas',
+  'Hosting & domēns iekļauts',
+  'Performance uzraudzīšana',
+  'Prioritārs atbalsts',
+  'Atceļams jebkurā brīdī',
+];
+---
+<section class="py-24 px-6" id="cenas">
+  <div class="max-w-6xl mx-auto">
+
+    <div class="reveal mb-6">
+      <span class="text-xs text-brand-accent font-semibold uppercase tracking-widest block mb-4">Cenas</span>
+      <h2 class="font-heading font-bold text-3xl sm:text-4xl">
+        Pielāgots dizains.<br />Godīgas cenas.
+      </h2>
+    </div>
+    <p class="reveal text-white/50 max-w-lg mb-14 leading-relaxed">
+      Fiksētas cenas, nekādi pārsteigumi. Tu zini precīzi, ko saņemsi un par cik.
+    </p>
+
+    <div class="grid md:grid-cols-2 gap-5 max-w-3xl">
+
+      <!-- Website plan -->
+      <div class="reveal relative bg-brand-surface border border-brand-accent/40 rounded-2xl p-8 shadow-glow-orange-sm">
+        <div class="absolute -top-3 left-8">
+          <span class="bg-brand-accent text-white text-xs font-semibold px-3 py-1 rounded-full">Populārākais</span>
+        </div>
+        <p class="text-sm text-white/50 mb-2 mt-2">Mājas lapa</p>
+        <div class="flex items-end gap-1 mb-1">
+          <span class="font-heading font-bold text-4xl">1300</span>
+          <span class="text-white/40 text-sm mb-1.5">EUR</span>
+        </div>
+        <p class="text-xs text-white/30 mb-7">Vienreizējs maksājums · Nekāda priekšapmaksa</p>
+        <ul class="space-y-3 mb-8">
+          {website.map(item => (
+            <li class="flex items-start gap-3 text-sm text-white/65">
+              <svg class="w-4 h-4 text-brand-accent flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+              {item}
+            </li>
+          ))}
+        </ul>
+        <a
+          href="#zvans"
+          class="block text-center bg-brand-accent hover:bg-brand-accent-hover text-white font-semibold text-sm px-6 py-3 rounded-full transition-colors duration-200"
+        >
+          Sākt projektu
+        </a>
+      </div>
+
+      <!-- Maintenance plan -->
+      <div class="reveal bg-brand-surface border border-white/8 rounded-2xl p-8 hover:border-white/15 transition-all duration-300" style="transition-delay: 80ms">
+        <p class="text-sm text-white/50 mb-2">Uzturēšana</p>
+        <div class="flex items-end gap-1 mb-1">
+          <span class="font-heading font-bold text-4xl">200</span>
+          <span class="text-white/40 text-sm mb-1.5">EUR / mēn</span>
+        </div>
+        <p class="text-xs text-white/30 mb-7">Ikmēneša abonements · Atceļams jebkurā brīdī</p>
+        <ul class="space-y-3 mb-8">
+          {maintenance.map(item => (
+            <li class="flex items-start gap-3 text-sm text-white/65">
+              <svg class="w-4 h-4 text-white/30 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+              {item}
+            </li>
+          ))}
+        </ul>
+        <a
+          href="#zvans"
+          class="block text-center border border-white/15 hover:border-white/30 text-white/70 hover:text-white font-semibold text-sm px-6 py-3 rounded-full transition-all duration-200"
+        >
+          Uzzināt vairāk
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>

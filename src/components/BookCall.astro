@@ -1,0 +1,38 @@
+---
+// Replace with your actual Cal.com link
+const calLink = 'https://cal.com/gustavsdornis';
+---
+<section class="py-24 px-6" id="zvans">
+  <div class="max-w-6xl mx-auto">
+
+    <div class="reveal relative bg-brand-surface border border-white/8 rounded-3xl p-10 md:p-16 overflow-hidden text-center">
+
+      <!-- Background glow -->
+      <div class="pointer-events-none absolute inset-0 flex items-center justify-center">
+        <div class="w-96 h-96 rounded-full bg-brand-accent/6 blur-[80px]"></div>
+      </div>
+
+      <div class="relative">
+        <span class="text-xs text-brand-accent font-semibold uppercase tracking-widest block mb-5">Sākam?</span>
+        <h2 class="font-heading font-bold text-3xl sm:text-4xl md:text-5xl mb-5">
+          Rezervē atklāšanas zvanu
+        </h2>
+        <p class="text-white/50 max-w-md mx-auto mb-10 leading-relaxed">
+          30 minūtes — bez maksas, bez saistībām. Aprunājam tavu projektu un es paskaidrošu, kā varu palīdzēt.
+        </p>
+        <a
+          href={calLink}
+          target="_blank"
+          rel="noopener"
+          class="inline-flex items-center gap-2 bg-brand-accent hover:bg-brand-accent-hover text-white font-semibold text-sm px-8 py-4 rounded-full transition-colors duration-200"
+        >
+          Rezervēt bezmaksas zvanu
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <p class="text-white/25 text-xs mt-4">Izmantojot Cal.com · Bezmaksas · Bez saistībām</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>

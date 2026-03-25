@@ -1,0 +1,54 @@
+---
+const features = [
+  {
+    title: 'Pielāgots animāciju dizains',
+    desc: 'Katra mājas lapa ir unikāla — ar animācijām un mijiedarbībām, kas padara to neaizmirstamu.',
+    icon: `<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>`,
+  },
+  {
+    title: 'Maksā tikai par gatavo dizainu',
+    desc: 'Nekāda priekšapmaksa. Tu redzi gatavo rezultātu un tikai tad izlemj maksāt.',
+    icon: `<path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>`,
+  },
+  {
+    title: 'Gatavs mājas lapai mazāk kā nedēļā',
+    desc: 'Ātrs process — tavi klienti nevar gaidīt. Stratēģija, dizains un izstrāde vienuviet.',
+    icon: `<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>`,
+  },
+  {
+    title: 'Bezmaksas atbalsts pēc palaišanas',
+    desc: 'Pirmais mēnesis bez maksas — jautājumi, labojumi, izmaiņas. Tu neesi viens.',
+    icon: `<path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>`,
+  },
+];
+---
+<section class="py-24 px-6">
+  <div class="max-w-6xl mx-auto">
+
+    <div class="reveal mb-6">
+      <span class="text-xs text-brand-accent font-semibold uppercase tracking-widest block mb-4">Priekšrocības</span>
+      <h2 class="font-heading font-bold text-3xl sm:text-4xl">
+        Es to padaru super viegli
+      </h2>
+    </div>
+    <p class="reveal text-white/50 max-w-lg mb-14 leading-relaxed">
+      Strādāt ar mani nozīmē vienkāršu procesu, skaidras cenas un rezultātu, ar ko leposies.
+    </p>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      {features.map((f, i) => (
+        <div
+          class="reveal bg-brand-surface border border-white/8 rounded-2xl p-6 hover:border-brand-accent/25 hover:shadow-glow-orange-sm transition-all duration-300"
+          style={`transition-delay: ${i * 60}ms`}
+        >
+          <div class="w-10 h-10 rounded-xl bg-brand-accent/15 flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" set:html={f.icon} />
+          </div>
+          <h3 class="font-heading font-semibold text-sm text-white mb-2">{f.title}</h3>
+          <p class="text-xs text-white/45 leading-relaxed">{f.desc}</p>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>

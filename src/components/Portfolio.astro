@@ -1,0 +1,47 @@
+---
+// Replace src values with real screenshots of your projects
+const projects = [
+  { title: 'Locio', category: 'Webdizains & Framer', href: '#' },
+  { title: 'Kasparsons', category: 'Webdizains & Framer', href: '#' },
+  { title: 'Projekts 3', category: 'Webdizains', href: '#' },
+];
+---
+<section class="py-24 px-6" id="portfolio">
+  <div class="max-w-6xl mx-auto">
+
+    <div class="reveal mb-6">
+      <span class="text-xs text-brand-accent font-semibold uppercase tracking-widest block mb-4">Portfolio</span>
+      <h2 class="font-heading font-bold text-3xl sm:text-4xl leading-tight">
+        Tieši šeit es ienāku
+      </h2>
+    </div>
+    <p class="reveal text-white/50 max-w-xl mb-14 leading-relaxed">
+      No cīņas ar pašdarinātām mājas lapām līdz profesinoālai vietnei, kas izskatās šādi.
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-5">
+      {projects.map((p, i) => (
+        <a
+          href={p.href}
+          target="_blank"
+          rel="noopener"
+          class="reveal group block bg-brand-surface border border-white/8 rounded-2xl overflow-hidden hover:border-brand-accent/30 hover:shadow-glow-orange-sm transition-all duration-300"
+          style={`transition-delay: ${i * 80}ms`}
+        >
+          <!-- Placeholder image area — replace with <img src="..." /> -->
+          <div class="aspect-[16/10] bg-brand-elevated flex items-center justify-center overflow-hidden">
+            <span class="text-white/15 text-sm font-medium">Screenshot</span>
+          </div>
+          <div class="p-5 flex items-center justify-between">
+            <div>
+              <p class="font-heading font-semibold text-sm text-white">{p.title}</p>
+              <p class="text-xs text-white/40 mt-0.5">{p.category}</p>
+            </div>
+            <svg class="w-4 h-4 text-white/25 group-hover:text-brand-accent group-hover:translate-x-1 transition-all duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+      ))}
+    </div>
+
+  </div>
+</section>
