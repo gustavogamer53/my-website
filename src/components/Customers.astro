@@ -1,0 +1,53 @@
+---
+const testimonials = [
+  {
+    quote: "Nevarēju atrast laiku, lai pats izstrādātu mājas lapu. Gustavs piegādāja rezultātus, kas pārsniedza manas cerības, un par pārsteigumu pieejamu cenu.",
+    name: "Mārtiņš",
+    role: "Dibinātājs, Protectwise",
+  },
+  {
+    quote: "Nevarētu būt laimīgāks par mūsu jauno mājas lapu. Blogs ir elegants, intuitīvs un veido uzticību.",
+    name: "Niklāvs",
+    role: "Partneris, Forte Logistics",
+  },
+  {
+    quote: "Komunikācija bija ātra un skaidra. Pēc projekta pabeigšanas Gustavs palika pieejams jautājumiem un tulkošanai.",
+    name: "Kristofers",
+    role: "Dibinātājs, Kynexis",
+  },
+];
+---
+<section class="py-24 px-6" id="par-mani">
+  <div class="max-w-6xl mx-auto">
+
+    <div class="flex flex-col md:flex-row gap-12 md:gap-20 mb-14">
+      <div class="reveal flex-1">
+        <div class="mb-4"><span class="tag">Klienti</span></div>
+        <h2 class="font-['Space_Mono'] font-bold text-3xl sm:text-4xl leading-tight">
+          Laimīgi klienti no dažādām nozarēm
+        </h2>
+      </div>
+      <div class="reveal flex-1 flex items-end">
+        <p class="text-white/50 font-['Inter'] text-sm leading-relaxed">
+          Labas idejas ir pelnījušas labu dizainu. Strādājam ar augošiem uzņēmumiem no visām nozarēm — no iedīgļa stadijas līdz izveidotam zīmolam — un rūpējamies par visiem mārketinga materiāliem, lai viņi varētu gūt panākumus.
+        </p>
+      </div>
+    </div>
+
+    <!-- Testimonial cards — match original 3-column with slight style variation -->
+    <div class="grid md:grid-cols-3 gap-px bg-white/8 rounded-2xl overflow-hidden">
+      {testimonials.map((t, i) => (
+        <div class="reveal bg-[#111111] p-7 hover:bg-[#161616] transition-colors duration-200" style={`transition-delay:${i*60}ms`}>
+          <p class="font-['Inter'] text-sm text-white/60 leading-relaxed mb-8">
+            "{t.quote}"
+          </p>
+          <div>
+            <p class="font-['Inter'] font-medium text-sm text-white">{t.name}</p>
+            <p class="font-['Inter'] text-xs text-white/35 mt-0.5">{t.role}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>

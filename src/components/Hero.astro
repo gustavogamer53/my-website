@@ -1,57 +1,42 @@
 ---
 ---
-<section class="relative min-h-screen flex flex-col justify-center pt-24 pb-20 px-6">
+<section class="min-h-screen flex items-center pt-20 pb-16 px-6">
+  <div class="max-w-6xl mx-auto w-full">
 
-  <!-- Subtle radial glow behind text -->
-  <div class="pointer-events-none absolute inset-0 flex items-center justify-center">
-    <div class="w-[600px] h-[600px] rounded-full bg-brand-accent/5 blur-[120px]"></div>
-  </div>
-
-  <div class="relative max-w-6xl mx-auto w-full">
-
-    <!-- Availability badge -->
-    <div class="inline-flex items-center gap-2 border border-white/10 bg-white/5 rounded-full px-4 py-1.5 mb-8">
-      <span class="w-2 h-2 rounded-full bg-brand-accent animate-pulse"></span>
-      <span class="text-xs text-white/60 font-medium">2 brīvas vietas šomēnes</span>
-    </div>
-
-    <!-- Headline -->
-    <h1 class="font-heading font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.05] tracking-tight max-w-4xl mb-6">
-      Es veidoju interesantas,<br />
-      <span class="text-brand-accent">unikālas,</span> iespaidīgas<br />
-      mājas lapas
+    <h1 class="font-['Space_Mono'] font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.1] tracking-tight max-w-4xl mb-8">
+      Es veidoju interesantas, unikālas, iespaidīgas mājas lapas
     </h1>
 
-    <!-- Subtext -->
-    <p class="text-white/50 text-lg max-w-xl mb-10 leading-relaxed">
-      Pielāgots dizains uzņēmējiem, kuri vēlas izcelties — mājas lapas, kas ne tikai izskatās labi, bet arī piesaista klientus.
-    </p>
+    <div class="flex flex-col gap-6 max-w-xl">
+      <p class="text-white/55 text-base leading-relaxed font-['Inter']">
+        Pielāgots webdizains uzņēmējiem, kuri vēlas izcelties, izskatīties profesionāli un pārvērst apmeklētājus klientos.
+      </p>
 
-    <!-- CTAs -->
-    <div class="flex flex-col sm:flex-row gap-4">
-      <a
-        href="#zvans"
-        class="inline-flex items-center justify-center gap-2 bg-brand-accent hover:bg-brand-accent-hover text-white font-semibold text-sm px-7 py-3.5 rounded-full transition-colors duration-200"
-      >
-        Bezmaksas dizaina koncepcija
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
-      <a
-        href="#portfolio"
-        class="inline-flex items-center justify-center gap-2 border border-white/15 hover:border-white/30 text-white/70 hover:text-white font-medium text-sm px-7 py-3.5 rounded-full transition-all duration-200"
-      >
-        Apskatīt darbus
-      </a>
-    </div>
+      <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+        <!-- Availability badge -->
+        <div class="flex items-center gap-2 border border-white/10 rounded-full px-4 py-1.5">
+          <div class="w-2 h-2 rounded-full bg-[#f97316] animate-pulse"></div>
+          <span class="text-xs text-white/55 font-['Inter']">2 brīvas vietas šomēnes</span>
+        </div>
 
-    <!-- Social proof strip -->
-    <div class="mt-16 pt-8 border-t border-white/8 flex flex-wrap gap-6 items-center">
-      <span class="text-xs text-white/30 uppercase tracking-widest">Uzticējas</span>
-      <div class="flex flex-wrap gap-6 items-center">
-        <!-- Replace with real logo SVGs -->
-        {['Locio', 'Kasparsons', 'Klients 3', 'Klients 4'].map(name => (
-          <span class="text-white/25 text-sm font-medium tracking-wide">{name}</span>
-        ))}
+        <!-- CTA buttons -->
+        <div class="flex items-center gap-3">
+          <a
+            href="#zvans"
+            class="bg-[#f97316] hover:bg-[#ea6c00] text-white text-sm font-['Inter'] font-medium px-5 py-2.5 rounded-full transition-colors duration-200"
+          >
+            Bezmaksas dizaina koncepcija
+          </a>
+          <a
+            href="#portfolio"
+            class="flex items-center justify-center w-9 h-9 border border-white/15 hover:border-white/30 rounded-full transition-colors duration-200"
+            aria-label="Apskatīt portfolio"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white/60">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
       </div>
     </div>
 

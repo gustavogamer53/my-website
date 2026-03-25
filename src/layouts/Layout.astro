@@ -5,7 +5,7 @@ interface Props {
 }
 const {
   title = 'Gustavs Dornis — Webdizainers & Framer izstrādātājs',
-  description = 'Pielāgots webdizains un Framer izstrāde uzņēmējiem, kuri vēlas izcelties.',
+  description = 'Pielāgots webdizains uzņēmējiem, kuri vēlas izcelties, izskatīties profesionāli un pārvērst apmeklētājus klientos.',
 } = Astro.props;
 ---
 <!DOCTYPE html>
@@ -14,16 +14,12 @@ const {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:ital,wght@0,400;0,500;1,400&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
   </head>
-  <body class="bg-brand-bg text-white font-body antialiased overflow-x-hidden">
+  <body class="bg-[#111111] text-white antialiased overflow-x-hidden">
     <slot />
   </body>
 </html>
@@ -32,10 +28,22 @@ const {
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
 
-  /* Fade-in on scroll */
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    background-color: #f97316;
+    color: white;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 4px 12px;
+    border-radius: 100px;
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 0.02em;
+  }
+
   .reveal {
     opacity: 0;
-    transform: translateY(24px);
+    transform: translateY(20px);
     transition: opacity 0.5s ease, transform 0.5s ease;
   }
   .reveal.visible {
@@ -47,7 +55,7 @@ const {
 <script>
   const observer = new IntersectionObserver(
     (entries) => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }),
-    { threshold: 0.1 }
+    { threshold: 0.08 }
   );
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 </script>
