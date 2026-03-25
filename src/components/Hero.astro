@@ -1,0 +1,79 @@
+---
+---
+<section class="relative w-full h-screen overflow-hidden">
+
+  <!-- Unicorn Studio full-screen background -->
+  <div
+    data-us-project="AspHcdBB5mdDHP1q8O4D"
+    class="absolute inset-0 w-full h-full"
+    style="z-index:0"
+  ></div>
+
+  <!-- Nav — top right -->
+  <nav class="absolute top-0 right-0 z-20 flex items-center gap-6 px-8 py-6">
+    <a href="#pakalpojumi" class="text-sm text-white/80 hover:text-white transition-colors">Pakalpojumi</a>
+    <a href="#par-mani"    class="text-sm text-white/80 hover:text-white transition-colors">Par mani</a>
+    <a href="#cenas"       class="text-sm text-white/80 hover:text-white transition-colors">Cenas</a>
+    <a
+      href="#zvans"
+      class="bg-[#FF9A67] hover:bg-[#f08550] text-white text-sm font-semibold px-5 py-2 rounded-full transition-colors duration-200"
+    >
+      Book a demo
+    </a>
+  </nav>
+
+  <!-- Heading — top left -->
+  <div class="absolute top-0 left-0 z-10 px-8 pt-14 max-w-xl">
+    <h1 class="font-bold text-[clamp(2.8rem,5.5vw,5rem)] leading-[1.05] tracking-tight">
+      Es veidoju<br />
+      interesantas un<br />
+      unikālas mājaslapas
+    </h1>
+  </div>
+
+  <!-- Bottom left — subtext -->
+  <div class="absolute bottom-0 left-0 z-10 px-8 pb-10 max-w-sm">
+    <p class="text-white/60 text-sm leading-relaxed">
+      Pielāgotas mājas lapas dizains uzņēmējiem, kuri vēlas izskatīties profesionāli, izcelties konkurentu vidū un pārvērst apmeklētājus par klientiem.
+    </p>
+  </div>
+
+  <!-- Bottom right — badges -->
+  <div class="absolute bottom-0 right-0 z-10 px-8 pb-10 flex flex-col items-end gap-3">
+    <!-- Spots badge -->
+    <div class="flex items-center gap-2 bg-black/40 backdrop-blur-sm border border-white/10 rounded-full px-4 py-2">
+      <span class="w-2 h-2 rounded-full bg-[#FF9A67] animate-pulse flex-shrink-0"></span>
+      <span class="text-xs text-white/70">2 Spots left this month</span>
+    </div>
+    <!-- CTA button -->
+    <div class="flex items-center gap-2">
+      <div class="bg-white text-black text-sm font-semibold px-6 py-2.5 rounded-full">
+        Free design concept
+      </div>
+      <a
+        href="#zvans"
+        class="w-9 h-9 rounded-full bg-[#FF9A67] hover:bg-[#f08550] flex items-center justify-center transition-colors duration-200"
+        aria-label="Sākt"
+      >
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+</section>
+
+<!-- Unicorn Studio script -->
+<script>
+  (function () {
+    const script = document.createElement('script');
+    script.src = 'https://cdn.unicorn.studio/v1.4.0/unicornStudio.umd.js';
+    script.onload = () => {
+      if (window.UnicornStudio) {
+        window.UnicornStudio.init();
+      }
+    };
+    document.head.appendChild(script);
+  })();
+</script>
